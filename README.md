@@ -1,6 +1,5 @@
 # Autonomous Delivery System
-
-ATMega128P와 uC/OS-II 기반의 자율주행 택배 시스템
+STM32와 uC/OS-II 기반의 자율주행 택배 시스템
 
 ## 프로젝트 개요
 대학교 4학년 임베디드 시스템 수업 팀 프로젝트로 제작한 자율주행 택배 로봇 시스템입니다.
@@ -11,7 +10,7 @@ ATMega128P와 uC/OS-II 기반의 자율주행 택배 시스템
 - UNLOADING : 목적지 도착 후 짐 하역 완료 감지
 
 ## 사용 기술
-- ATMega128P
+- STM32
 - C언어
 - uC/OS-II (실시간 운영체제)
 - 세마포어, 메일박스를 활용한 Task 간 동기화
